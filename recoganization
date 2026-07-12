@@ -1,0 +1,81 @@
+# 🚗 Real-Time License Plate Recognition using Jetson Nano
+
+## Overview
+
+This project performs Automatic License Plate Recognition (ALPR) on live video captured using a USB camera connected to NVIDIA Jetson Nano.
+
+The system detects license plates in real time and extracts the plate number using Optical Character Recognition (OCR).
+
+---
+
+## Features
+
+- Real-time video processing
+- License plate detection
+- OCR using EasyOCR
+- Display detected plate
+- Save plate number with timestamp
+- Optimized for Jetson Nano
+
+---
+
+## Technologies
+
+- Python
+- OpenCV
+- YOLOv8
+- EasyOCR
+- NumPy
+- NVIDIA Jetson Nano
+
+---
+
+## Hardware
+
+- Jetson Nano
+- USB Camera
+- SD Card
+- Ubuntu (JetPack)
+
+---
+
+## Installation
+
+```bash
+git clone https://github.com/yourusername/Real-Time-License-Plate-Recognition.git
+
+cd Real-Time-License-Plate-Recognition
+
+pip install -r requirements.txt
+
+python main.py
+```
+
+---
+
+## Output
+
+```
+Detected Plate:
+
+MH12AB1234
+
+Time:
+03:45 PM
+```
+
+---
+
+## Applications
+
+- Smart Parking
+- Toll Collection
+- Security Surveillance
+- Vehicle Tracking
+- Campus Entry System
+
+---
+
+## Author
+
+Kashish Bajpai
